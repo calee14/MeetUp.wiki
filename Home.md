@@ -1,6 +1,6 @@
 Welcome to the MeetUp wiki!
 # Meetup
-(Insert App Name Here) is an app that allows for groups of up to ten people to quickly schedule a meeting. Each group member selects the hours of a day during which they are available, and the app returns the common times to the users.
+Meetly is an app that allows for groups of up to ten people to quickly schedule a meeting. Each group member selects the hours of a day during which they are available, and the app returns the common times to the users.
 
 
 ## Audience
